@@ -4,11 +4,11 @@
 
 - 🔭 I’m currently working on [ecombuy](https://github.com/UddamB/ecombuy-app)
 
-- 🌱 I’m currently learning **Django, Node.js, React.js**
+- 🌱 I’m currently learning **LangChain & LangGraph**
 
 - 👨‍💻 All of my projects are available at [https://uddambhathal.ca/](https://uddambhathal.ca/)
 
-- 💬 Ask me about **AI, SaaS, Cloud Deployment**
+- 💬 Ask me about **Agentic commerce & orchestration**
 
 - 📫 How to reach me **Uddamsingh14@gmail.com**
 
