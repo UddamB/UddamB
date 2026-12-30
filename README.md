@@ -8,7 +8,7 @@
 
 - 👨‍💻 All of my projects are available at [https://uddambhathal.ca/](https://uddambhathal.ca/)
 
-- 💬 Ask me about **Agentic commerce & orchestration**
+- 💬 Ask me about **agentic commerce & orchestration**
 
 - 📫 How to reach me **Uddamsingh14@gmail.com**
 
